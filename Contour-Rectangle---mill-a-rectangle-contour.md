@@ -5,7 +5,7 @@
 ## main.py
 
 
-## contourArc.py
+## contourRect.py
 
 
 ## additional information
