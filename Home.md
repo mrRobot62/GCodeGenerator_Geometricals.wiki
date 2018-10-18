@@ -10,8 +10,7 @@ Implemented shapes, pockets, surfaces, drillings....
 |[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/contour/circle-pic1_5.jpg)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/mill-a-circle-with-depth-Z)| mill a circle with radius r and depth z |
 |[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/contour/rectangle-pic1_5.jpg)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/mill-a-rectangle-with-depth-Z) | mill a rectangle with height 'a' and width 'b' |
 |[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/contour/mill-circle-points.png)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/mill-several-holes-on-circle) | mill holes with radius 'r1' on a circle with radius 'r2' |
-|[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/contour/mill-rect-grid-points.jpg
-)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/mill-several-holes-on-circle) | mill holes with radius 'r1' on a grid with number of holes on X and number of holes for Y. You can define distances for both directions |
+|[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/contour/mill-rect-grid-points.jpg)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/mill-several-holes-on-circle) | mill holes with radius 'R' on a grid with number of holes on X and number of holes for Y. You can define distances for both directions |
 
 
 
