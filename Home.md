@@ -18,6 +18,7 @@ Implemented shapes, pockets, surfaces, drillings....
 |What|Content|
 |-------------------|---------------------------------------------------------------------------------------------|
 |[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/pocket/MillRoundRectPocket_3.002.png)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/pocket-milling-a-round-rectangle)| mill a round rectangle pocket |
+|[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/pocket/PocketCircle.005.png)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/milling-a-circle-pocket)| mill a circle pocket |
 
 
 
