@@ -30,3 +30,6 @@ Implemented shapes, pockets, surfaces, drillings....
 # Implementation for surface
 |What|Content|
 |-------------------|---------------------------------------------------------------------------------------------|
+
+#Coding tips
+[some tips](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/milling-a-circle-pocket)
