@@ -31,5 +31,5 @@ Implemented shapes, pockets, surfaces, drillings....
 |What|Content|
 |-------------------|---------------------------------------------------------------------------------------------|
 
-#Coding tips
-[some tips](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/milling-a-circle-pocket)
+# You want to code your own GCode?
+[some tips](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/Coding-tips)
