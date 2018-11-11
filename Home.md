@@ -30,7 +30,7 @@ Implemented shapes, pockets, surfaces, drillings....
 # Implementation for surface
 |What|Content|
 |-------------------|---------------------------------------------------------------------------------------------|
-|[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/surface/zigzag_X_001.png)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/Smooth-a-rectangle-surface)| smooth a rectrangle surface |
+|[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/surface/zigzag_X_001.png)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/Smooth-a-rectangle-surface)| smooth a rectangle surface |
 
 # You want to code your own GCode?
 [some tips](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/Coding-tips)
