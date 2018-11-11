@@ -25,7 +25,7 @@ Implemented shapes, pockets, surfaces, drillings....
 # Implementation for drilling
 |What|Content|
 |-------------------|---------------------------------------------------------------------------------------------|
-
+|[![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/drilling/drillHolesGrid.005.png)](https://github.com/mrRobot62/GCodeGenerator_Geometricals/wiki/Drilling-holes-in-a-grid)| drilling holes in a grid |
 
 # Implementation for surface
 |What|Content|
