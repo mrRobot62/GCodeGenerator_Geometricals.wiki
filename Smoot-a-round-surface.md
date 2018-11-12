@@ -5,7 +5,7 @@
 ## main.py
 
 
-## pocketCircle.py
+## surfaceCircle.py
 
 
 ## additional information
