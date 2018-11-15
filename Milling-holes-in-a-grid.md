@@ -4,15 +4,19 @@
 ## main.py
 **Importing the class file **
 
-```from contourMillHolesGrid import *```
+```
+from contourMillHolesGrid import *
+```
 
 **Adding menu entry**
 
-```self.ContourMenu.add_command(label="Holes on grid", command=self.DialogContourHolesGrid)
+```
+self.ContourMenu.add_command(label="Holes on grid", command=self.DialogContourHolesGrid)
 ```
 
 **Implementing call method for this implementation**
-```def DialogContourHolesGrid(self):
+```
+def DialogContourHolesGrid(self):
     print "DialogContourHolesGrid"
     title = "Mill holes on a grid"
     self.myApp = **ContourMillHolesGrid**(self.app, self.master, self.frame, title)
