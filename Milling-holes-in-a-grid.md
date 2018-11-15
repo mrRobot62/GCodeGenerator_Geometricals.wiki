@@ -2,10 +2,12 @@
 ![](https://github.com/mrRobot62/GCodeGenerator_Geometricals/blob/master/img/contour/mill-rect-grid-points.jpg)
 
 ## main.py
-**Importing the class **
+**Importing the class file **
+
 ```from contourMillHolesGrid import *```
 
 **Adding menu entry**
+
 ```self.ContourMenu.add_command(label="Holes on grid", command=self.DialogContourHolesGrid)
 ```
 
